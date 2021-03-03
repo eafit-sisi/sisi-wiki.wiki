@@ -11,7 +11,7 @@ Aquí es donde se corren las aplicaciones que el usuario ve y a su vez ofrece lo
 Esta capa se encarga de realizar la trasformación de paquetes al formato que toda computadora puede entender. Los paquetes creados en esta capa son los que viajarán por todo el modelo OSI.
 
 ### Sesión
-Esta capa es la que se encarga de realizar, mantener y desconectar la conexión entre el equipo emisor y el equipo receptor. Aquí trabajan los protocolos [TCP](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Protocolos#protocolo-tcp) y [UDP](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Protocolos#protocolo-udp).
+Esta capa es la que se encarga de realizar, mantener y desconectar la conexión entre el equipo emisor y el equipo receptor. Aquí trabajan los protocolos [TCP](https://github.com/eafit-sisi/sisi-wiki/wiki/Protocolos#protocolo-tcp) y [UDP](https://github.com/eafit-sisi/sisi-wiki/wiki/Protocolos#protocolo-udp).
 
 ### Transporte
 Se encarga de realizar el trasporte entre los nodos que establecen la comunicación y a su vez entregarlos sin errores y con la secuencia ordenada, el tamaño de los paquetes es verificado por esta capa.

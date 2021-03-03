@@ -3,7 +3,7 @@
 ## White Hat
 
 #### Bloqueo de MAC
-Uno de los métodos de protección más comunes en las redes abiertas y en algunas cerradas es el bloqueo de las direcciones físicas (MAC), de este modo solo los dispositivos con las direcciones aceptadas dentro de las [listas blancas](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Hacking-WiFi#conceptos) de los AP, routers o diferentes dispositivos red. 
+Uno de los métodos de protección más comunes en las redes abiertas y en algunas cerradas es el bloqueo de las direcciones físicas (MAC), de este modo solo los dispositivos con las direcciones aceptadas dentro de las [listas blancas](https://github.com/eafit-sisi/sisi-wiki/wiki/Hacking-WiFi#conceptos) de los AP, routers o diferentes dispositivos red. 
 
 #### Contabilización de tiempo
 Uno de los métodos comunes para limitar el acceso a una red WiFi abierta es contabilizar el tiempo de conexión; lo que se hace es contar el tiempo desde que se conecta el dispositivo hasta que el tiempo estipulado por el administrador de la red se acabe, una vez esto suceda se desconecta el dispositivo para así darle conexión a nuevos dispositivos.
@@ -17,10 +17,10 @@ Dentro de las protecciones principales de las redes WPA se encuentra el cifrado 
 ## Black Hat
 
 ### Filtrado de MAC
-La forma de saltarse el filtrado de una MAC es simple por medio de un [spoofing de MAC](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/Hacking-WiFi#conceptos) se puede hacer creer al AP que un equipo registrado dentro de las listas blancas esta tratando de conectarse y así obtener acceso a la red.
+La forma de saltarse el filtrado de una MAC es simple por medio de un [spoofing de MAC](https://github.com/eafit-sisi/sisi-wiki/wiki/Hacking-WiFi#conceptos) se puede hacer creer al AP que un equipo registrado dentro de las listas blancas esta tratando de conectarse y así obtener acceso a la red.
 
 ### Contabilización de Tiempo
-La forma de saltarse el contador es usar una [Conexión VPN](https://github.com/SemilleroSeguridadInformatica/Sem-Security/wiki/VPN-VS-Proxy), lo que hace esto es que el tiempo de conexión nunca se cumple ya que el túnel VPN no le dará información al AP sobre el estado en el que el cliente se encuentra actualmente.
+La forma de saltarse el contador es usar una [Conexión VPN](https://github.com/eafit-sisi/sisi-wiki/wiki/VPN-VS-Proxy), lo que hace esto es que el tiempo de conexión nunca se cumple ya que el túnel VPN no le dará información al AP sobre el estado en el que el cliente se encuentra actualmente.
 
 ### Redes WEP
 Los programas principalmente usados para realizar ataques a esta red se pueden encontrar en [wifislax](http://www.wifislax.com/) y la suite de herramientas de [aircrack-ng](https://www.aircrack-ng.org/), a continuación dejo los ataques más comunes a estas redes:
